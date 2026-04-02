@@ -1,0 +1,1 @@
+[np.uint16(200), np.uint16(300), np.uint16(500), np.uint16(550), np.uint16(800), np.uint16(7100), np.uint16(10000)]
